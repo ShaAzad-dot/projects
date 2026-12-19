@@ -1,24 +1,26 @@
-# projects
-# Hi there, I'm Sha Azad 👋
+# Shahid Azad | Software Projects
 
-I'm a passionate **Full Stack Developer** and lifelong learner with experience in:
+A collection of my earlier PHP work and selected public software projects. I build responsive web applications and Android apps.
 
-- 🌐 Frontend: HTML, CSS, JavaScript, React, Bootstrap
-- 🛠 Backend: Node.js, PHP, Python, Laravel, ASP.Net
-- 💾 Databases: MySQL, SQL Server, MongoDB
-- 📱 Mobile: React Native, Kotlin, Swift
-- ☁ Cloud & Big Data: AWS, Machine Learning, AI
-- ✅ Tools: Git, GitHub, Postman, VS Code
-- 📚 Currently learning: [Next.js, DevOps, System Design]
+## Featured project
 
-## 🔍 Projects
-Check out some of my pinned repositories below for real-world projects I've worked on!
+### FinTrack — Android personal finance app
+Published on Google Play. Designed for expense tracking, loan and EMI management, credit-card monitoring, and financial reports.
 
-## 📫 Let's Connect!
-- LinkedIn: [Your LinkedIn URL]
-- Portfolio: [Your Portfolio URL]
-- Email: sha@example.com
+- [Install / view on Google Play](https://play.google.com/store/apps/details?id=com.shahid.fintrack)
+- [Developer website](https://shaazad-dot.github.io/shahidazad.github.io/)
 
----
+## Public repositories
 
-*“Code is like humor. When you have to explain it, it’s bad.” – Cory House*
+- [Developer website](https://github.com/ShaAzad-dot/shahidazad.github.io) — HTML-based app showcase and support website.
+- This repository — earlier PHP experiments and archived project files.
+
+## Development interests
+
+Full-stack web development, database-backed applications, Android development, and practical software products.
+
+## Connect
+
+- [GitHub profile](https://github.com/ShaAzad-dot)
+- [LinkedIn](https://www.linkedin.com/in/shahid-azad-4a288b384/)
+
